@@ -55,9 +55,9 @@ body {
 
 /* LOGO CLARITY ENHANCEMENT */
 .logo-img {
-    width: 48px; 
-    height: 48px; 
-    border-radius: 50%; 
+    width: 60px; 
+    height: 50px; 
+    border-radius: 60%; 
     object-fit: cover;
     border: 3px solid var(--accent); 
     box-shadow: 0 0 10px rgba(255, 51, 153, 0.5); 
@@ -796,4 +796,48 @@ body {
         right: 10px;
         width: 260px
     }
+}
+
+/* C LANGUAGE PAGES */
+
+.section-title {
+  text-align: center;
+  font-size: 1.4rem;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.author-list, .book-list {
+  padding: 20px;
+}
+
+.author-card {
+  padding: 15px;
+  margin: 10px 0;
+  background: var(--card-bg);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: 1px solid var(--border);
+}
+
+.author-card:hover {
+  transform: translateX(5px);
+  background: var(--hover-bg);
+}
+
+.book-list li {
+  background: var(--card-bg);
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  padding: 15px;
+  cursor: pointer;
 }

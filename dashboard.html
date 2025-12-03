@@ -16,7 +16,7 @@
     <section id="login-page" class="page active login-screen">
         <div class="login-card">
             <h1>Borrow Now</h1>
-            <p>Your seamless library experience.</p>
+            <p>Borrow Now, Learn With Us.</p>
             <button class="login-btn" data-action="login">Log In / Sign Up</button>
             <p class="small-text">Click the button to continue to the dashboard.</p>
         </div>
@@ -83,11 +83,33 @@
                         <button class="topic-btn">Python</button>
                         <button class="topic-btn">Java</button>
                         <button class="topic-btn">C++</button>
-                        <button class="topic-btn">C Language</button>
-                    </div>
-                </div>
-            </section>
+                    <button class="topic-btn" id="openCLanguage">C Language</button>
+        </div>
+      </div>
+    </section>
 
+ 
+    <section id="cLanguage" class="page">
+      <button class="back-btn" data-back="home">
+        <i class="fa fa-arrow-left"></i>
+      </button>
+
+      <h2 class="section-title">👨‍🏫 C Language Authors</h2>
+
+      <div class="author-list" id="authorList"></div>
+    </section>
+
+    <section id="authorBooks" class="page">
+      <button class="back-btn" id="backToAuthors">
+        <i class="fa fa-arrow-left"></i>
+      </button>
+
+      <h2 class="section-title" id="authorNameTitle"></h2>
+
+      <ul class="book-list" id="booksContainer"></ul>
+    </section>
+
+  </main>
             <section id="library" class="page">
                 <h2>📖 Your Library</h2>
                 <div class="library-buttons">
